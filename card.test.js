@@ -1,11 +1,11 @@
 const { calculateTotal } = require('./card');
 const { applyDiscount } = require('./card');
 
-test('sumar todos los items y dar precion final', () => {
+test('sumar todos los items (3) y dar precion final', () => {
   expect(calculateTotal([10,20,30])).toBe(60);
 });
 
-test('sumar todos los items y dar precion final', () => {
+test('sumar todos los items (2) y dar precion final', () => {
   expect(calculateTotal([5,5])).toBe(10);
 });
 
